@@ -6,6 +6,12 @@ This project uses Machine Learning to predict whether a customer is likely to le
 
 The main goal is to identify customers who may leave so that businesses can take suitable steps to improve customer retention and customer satisfaction.
 
+## Live Demo
+
+Try the deployed application here:
+
+https://sutartanisha825-blip-customer-churn-prediction-app-uxlcn1.streamlit.app/
+
 ## Dataset
 
 - **Dataset:** IBM Telco Customer Churn
